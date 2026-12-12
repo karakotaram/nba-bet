@@ -435,7 +435,7 @@ export default function App() {
               </div>
               <div className="mt-4 text-xs text-slate-500 space-y-1">
                 <p><span className="text-slate-400">Regular Season:</span> 16 - conference rank per team</p>
-                <p><span className="text-slate-400">NBA Cup:</span> Semi: +1, Runner-up: +2 more, Champion: +4 more</p>
+                <p><span className="text-slate-400">NBA Cup:</span> Semi: +1, Runner-up: +2, Champion: +4 (not cumulative)</p>
                 <p><span className="text-slate-400">Playoffs:</span> +6 per series win, Finals champion: +12 more</p>
                 <p><span className="text-slate-400">Last Place Bonus:</span> +3 for worst overall record</p>
               </div>
