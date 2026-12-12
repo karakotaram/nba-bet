@@ -110,9 +110,8 @@ export const HISTORIC_STANDINGS = [
 
 // NBA Cup 2026-27 Results
 // Update these as the tournament progresses
-// Teams that made semifinals get 1 point each
-// Runner-up gets 2 additional points (3 total)
-// Champion gets 4 additional points (5 total)
+// Points are not cumulative; each team scores only its best finish:
+// champion 4, runner-up 2, the two losing semifinalists 1 each
 // (2025-26: semis Thunder/Spurs/Magic/Knicks, runner-up Spurs, champion Knicks)
 export const NBA_CUP_RESULTS = {
   semifinalists: ["Celtics", "Hawks", "Spurs", "Grizzlies"], // All 4 teams that made semis
