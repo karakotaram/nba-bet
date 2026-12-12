@@ -115,9 +115,9 @@ export const HISTORIC_STANDINGS = [
 // Champion gets 4 additional points (5 total)
 // (2025-26: semis Thunder/Spurs/Magic/Knicks, runner-up Spurs, champion Knicks)
 export const NBA_CUP_RESULTS = {
-  semifinalists: [], // All 4 teams that made semis
-  runnerUp: null,    // Finals loser
-  champion: null     // Finals winner
+  semifinalists: ["Celtics", "Hawks", "Spurs", "Grizzlies"], // All 4 teams that made semis
+  runnerUp: "Spurs",    // Finals loser (Dec 11, 2026)
+  champion: "Celtics"   // Finals winner (Dec 11, 2026) - 94-84, Tatum MVP
 };
 
 // Playoffs 2026-27 Results
