@@ -267,7 +267,7 @@ export default function Simulator({ standings, realPlayoffResults }) {
         <div className="flex items-start gap-2 text-xs text-slate-400 bg-slate-800/40 border border-slate-700/50 rounded-lg px-3 py-2 max-w-2xl">
           <Info className="w-4 h-4 mt-0.5 text-blue-400 shrink-0" />
           <span>
-            Click a team in any matchup to set them as the series winner. Each series win is +6 pts; the NBA Finals champion gets an additional +12.
+            Click a team in any matchup to set them as the series winner. Each series win before the Finals is +6 pts; the NBA Finals champion gets +12 total.
             Completed series are pre-filled from live results.
           </span>
         </div>
