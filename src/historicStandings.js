@@ -2186,6 +2186,43 @@ export const DAILY_STANDINGS = {
       { team: "Clippers", w: 5, l: 21 },
       { team: "Kings", w: 4, l: 22 }
     ]
+  },
+
+  "2026-12-21": {
+    East: [
+      { team: "Celtics", w: 21, l: 8 },
+      { team: "76ers", w: 19, l: 9 },
+      { team: "Heat", w: 19, l: 9 },
+      { team: "Hawks", w: 17, l: 11 },
+      { team: "Pistons", w: 16, l: 12 },
+      { team: "Knicks", w: 15, l: 13 },
+      { team: "Magic", w: 14, l: 13 },
+      { team: "Raptors", w: 12, l: 16 },
+      { team: "Bulls", w: 12, l: 16 },
+      { team: "Pacers", w: 12, l: 16 },
+      { team: "Cavaliers", w: 12, l: 17 },
+      { team: "Nets", w: 10, l: 18 },
+      { team: "Wizards", w: 10, l: 19 },
+      { team: "Hornets", w: 9, l: 18 },
+      { team: "Bucks", w: 5, l: 25 }
+    ],
+    West: [
+      { team: "Spurs", w: 24, l: 6 },
+      { team: "Lakers", w: 22, l: 6 },
+      { team: "Rockets", w: 21, l: 8 },
+      { team: "Timberwolves", w: 20, l: 9 },
+      { team: "Grizzlies", w: 19, l: 11 },
+      { team: "Trail Blazers", w: 17, l: 11 },
+      { team: "Mavericks", w: 16, l: 11 },
+      { team: "Nuggets", w: 14, l: 12 },
+      { team: "Thunder", w: 15, l: 13 },
+      { team: "Warriors", w: 15, l: 13 },
+      { team: "Suns", w: 14, l: 14 },
+      { team: "Pelicans", w: 8, l: 22 },
+      { team: "Jazz", w: 7, l: 23 },
+      { team: "Clippers", w: 5, l: 22 },
+      { team: "Kings", w: 4, l: 23 }
+    ]
   }
 };
 
